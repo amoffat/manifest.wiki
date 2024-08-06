@@ -1,4 +1,4 @@
-Below we use microagents to implement a Choose Your Own Adventure-style story game. Each function serves as an microagent that handles a small part of the overall architecture. Creating these microagents is incredibly rapid due to `manifest`'s integration into Python.
+Below we use microagents to implement a Choose Your Own Adventure-style story game. Each function serves as an microagent that handles a small part of the overall architecture. The program itself is a mix of fuzzy state (interpreted by the LLM) and concrete state (interpreted by Python).
 
 ```python
 from dataclasses import dataclass
